@@ -18,7 +18,7 @@
     @media(prefers-reduced-motion:reduce){body:before,body:after,.visual:before{animation:none!important}}
     a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 36px));margin:auto}
     header{position:sticky;top:0;z-index:10;background:rgba(5,9,20,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-size:25px;font-weight:900;letter-spacing:1px;direction:ltr}.brand span{color:var(--cyan)}
+    .nav{height:72px;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:18px}.brand{font-size:25px;font-weight:900;letter-spacing:1px;direction:ltr}.brand span{color:var(--cyan)}
     .links{display:flex;gap:22px;color:var(--muted);font-size:14px}.links a:hover{color:white}
     .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:12px;background:linear-gradient(135deg,var(--blue),#0750d6);color:white;font-weight:700;border:1px solid #4da5ff;box-shadow:0 8px 30px #006dff30}
     .btn.alt{background:rgba(12,31,55,.72);border-color:#3b83c9;color:#f4f8ff;box-shadow:none}
@@ -69,7 +69,6 @@
       <div class="actions"><a class="btn" href="#services">اكتشف خدماتنا</a><a class="btn alt" href="#contact">تواصل معنا</a></div>
     </div>
     <div class="visual" aria-label="HAMDEX technology brand">
-      <span class="eyebrow" style="position:absolute;top:18px;right:18px">DIGITAL • CREATIVE • INNOVATIVE</span>
       <div class="mark">H<span>X</span></div>
       <p class="brand">HAMDE<span>X</span></p>
       <p>Digital Services &amp; Technology</p>
@@ -99,7 +98,7 @@
     </div>
   </section>
   <section id="contact">
-    <div class="wrap"><div class="cta"><h2>عندك مشروع وتحب تطوّرو؟</h2><p>احكيلنا على فكرتك، ونشوفو الحل الرقمي المناسب ليك.</p><a class="btn" href="https://wa.me/213791933242" target="_blank" rel="noopener noreferrer">تواصل معنا عبر WhatsApp</a><p style="font-size:12px;margin:14px 0 0">راسلنا مباشرة عبر واتساب على الرقم +213 791 933 242.</p></div></div>
+    <div class="wrap"><div class="cta"><h2>عندك مشروع وتحب تطوّرو؟</h2><p>احكيلنا على فكرتك، ونشوفو الحل الرقمي المناسب ليك.</p><a class="btn" href="https://wa.me/213791933242" target="_blank" rel="noopener noreferrer">تواصل معنا عبر WhatsApp</a></div></div>
   </section>
 </main>
 <footer><div class="wrap foot"><span class="brand">HAMDE<span>X</span></span><span>© <span id="year"></span> HAMDEX. جميع الحقوق محفوظة.</span><span>صُنع في الجزائر 🇩🇿</span></div></footer>
@@ -112,8 +111,6 @@
   <p class="drawer-label">إعدادات العرض</p>
   <button class="setting-btn" id="themeToggle"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg><strong id="themeText">نهاري</strong><span>تبديل</span></button>
   <button class="setting-btn" id="fontToggle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19 10 5l6 14M6.5 13h7M16 11h5m-2.5-2.5v5"/></svg><strong>حجم الخط</strong><span id="fontText">عادي</span></button>
-  <p class="drawer-label">روابط سريعة</p>
-  <a class="setting-btn" href="https://wa.me/213791933242" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5Z"/><path d="M9 8.5c.5 2 2 3.5 4 4l1-1 2 1c-.5 2-2 2.5-3.5 2-3-1-5-3-6-6-.5-1.5 0-3 2-3.5l1 2z"/></svg><strong>راسلنا عبر WhatsApp</strong><span>فتح</span></a>
   <p style="color:#8eabc9;font-size:12px;margin-top:22px">HAMDEX — أفكار رقمية.. حلول مبتكرة.</p>
 </aside>
 <a class="whatsapp-float" href="https://wa.me/213791933242" target="_blank" rel="noopener noreferrer" aria-label="تواصل معنا عبر واتساب" title="تواصل معنا عبر WhatsApp">◉</a>
